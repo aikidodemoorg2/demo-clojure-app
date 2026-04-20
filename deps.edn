@@ -10,7 +10,11 @@
   integrant/integrant {:mvn/version "0.7.0"}
   selmer/selmer {:mvn/version "1.12.2"}
   http-kit/http-kit {:mvn/version "2.5.0"}
-  nubank/matcher-combinators {:mvn/version "3.9.1"}}
+  nubank/matcher-combinators {:mvn/version "3.9.1"}
+  com.fasterxml.jackson.core/jackson-core {:mvn/version "2.18.6"}
+  com.google.code.gson/gson {:mvn/version "2.8.9"}
+  com.google.protobuf/protobuf-java {:mvn/version "3.25.5"}
+  com.google.guava/guava {:mvn/version "32.0.0-android"}}
 
  :aliases
  {:nrepl
